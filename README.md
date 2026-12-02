@@ -5,15 +5,15 @@
 
 ## ✨ Features
 
-- **Four levels**: Easy, Medium, Hard, Expert.  
-- **Timer & Best Score**: Tracks your fastest time per level and celebrates new records with a “New Best!” badge.  
-- **Mistake Counter**: Wrong guesses count toward the 5-mistake limit without filling bad numbers into the board.  
-- **Smart Notes**: Notes mode supports pencil marks, and notes are cleaned from related cells when numbers are placed.  
-- **Undo, Erase, Notes & Hints** buttons: All accessible via icons, keyboard, or touch.  
-- **Pause Mode**: Pausing stops the timer and hides the board until you resume.  
-- **Progress Tracking**: Shows completion percentage and remaining cells.  
-- **Cross-platform**: Play seamlessly on desktop, tablet, or mobile devices.  
-- **Light & Dark Mode**: Fresh sky/amber light mode with teal accents and a deep cyan-toned dark mode.
+- **Four levels**: Choose Easy, Medium, Hard, or Expert for a puzzle that matches your experience or gives you a new challenge.
+- **Timer & Best Score**: Track how long each puzzle takes, save your fastest time for each difficulty, and celebrate a new record with a “New Best!” badge.
+- **Mistake Counter**: Keep track of incorrect guesses with a five-mistake limit, while wrong answers stay off the board.
+- **Smart Notes**: Write small reminder numbers in squares to track possible answers, with related notes automatically cleared as you place numbers.
+- **Undo, Erase, Notes & Hints** buttons: Correct a move, clear a square, record possible answers, or get help using the on-screen buttons, keyboard shortcuts, or touch controls.
+- **Pause Mode**: Take a break without affecting your time, with the puzzle hidden until you are ready to continue.
+- **Progress Tracking**: See the percentage of the puzzle you have completed and how many squares remain empty.
+- **Cross-platform**: Play on a computer, tablet, or phone using mouse, keyboard, or touch controls.
+- **Light & Dark Mode**: Choose a bright sky-and-amber appearance with teal accents or a darker appearance with deep cyan tones.
 
 ## 🎮 How To Play:  
 
@@ -43,11 +43,11 @@
 
 ## 🛠 Tech Stack
 
-- **React + TypeScript** — Core game logic and UI.  
-- **TailwindCSS** — Styling, themes, and responsive design.  
-- **Vite** — Fast development server and build tool.  
-- **LocalStorage** — Store best times and user settings (notes mode, theme).  
-- **Haptics (on mobile)** — Subtle feedback on taps for immersive play.  
+- **React + TypeScript** — Handle the puzzle rules and player actions while keeping the board, timer, and controls updated.
+- **TailwindCSS** — Styles the game’s colors, themes, and layout so it fits different screen sizes.
+- **Vite** — Provides a local preview during development and prepares the game’s files for publishing online.
+- **LocalStorage** — Remembers your best times, notes setting, and preferred theme in your browser between visits.
+- **Haptics (on mobile)** — Provides gentle vibration feedback when you tap on supported mobile devices.
 
 ---
 
