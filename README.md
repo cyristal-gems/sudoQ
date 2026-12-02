@@ -1,5 +1,5 @@
 # sudoQ
-**sudoQ** is a Sudoku puzzle game with four difficulty levels: **Easy, Medium, Hard, Expert**. The goal is to fill the 9×9 grid so that each row, column, and 3×3 box contains the numbers 1–9 with no duplicates. You can track your best times, follow your progress, use notes and hints, and play comfortably on any device with intuitive touch, mouse, and keyboard controls.
+**sudoQ** is a Sudoku puzzle game with four difficulty levels: **Easy, Medium, Hard, Expert**. The goal is to fill the 9×9 grid so that each row, column, and 3×3 box contains the numbers 1–9 with no duplicates. You can track your best times, follow your progress, use notes and hints, and play comfortably on any device.
 
 ---
 
